@@ -1,1 +1,33 @@
+[Rule]
 
+# 域名后缀、完整域名和关键字。接入 VPN 后可比较三个地址返回的出口 IP。
+# 代理 https://ipinfo.io/ip
+DOMAIN-SUFFIX,ipinfo.io,PROXY
+# 直连 https://api.ipify.org
+DOMAIN,api.ipify.org,DIRECT
+# 关键字匹配 https://api64.ipify.org
+DOMAIN-KEYWORD,api64.ipify,DIRECT
+# 阻止 https://example.org/
+DOMAIN,example.org,REJECT
+
+# 业务域名直连
+DOMAIN-SUFFIX,oray.com,DIRECT
+
+# IPv4 网段和单地址代理示例。只匹配列出的地址范围。
+IP-CIDR,208.43.122.128/27,PROXY,no-resolve
+IP-CIDR,149.154.160.0/20,PROXY,no-resolve
+IP-CIDR,31.13.64.51/32,PROXY,no-resolve
+
+# IPv4 单地址直连测试。https://1.1.1.1/cdn-cgi/trace 返回的 ip= 可用于对照。
+IP-CIDR,1.1.1.1/32,DIRECT,no-resolve
+# IPv6 文档网段示例，用于验证导入和配置生成。
+IP-CIDR6,2001:db8::/32,DIRECT,no-resolve
+
+# 本机和私有网络直连
+DOMAIN,localhost,DIRECT
+DOMAIN-SUFFIX,local,DIRECT
+IP-CIDR,0.0.0.0/8,DIRECT
+GEOIP,PRIVATE,DIRECT
+
+# 其余流量走当前选中的代理节点。测试时可改成 FINAL,DIRECT 对照。
+FINAL,PROXY
