@@ -2,9 +2,9 @@
 
 # 域名后缀、完整域名和关键字。接入 VPN 后可比较三个地址返回的出口 IP。
 # 代理 https://ipinfo.io/ip
-DOMAIN-SUFFIX,ipinfo.io,PROXY
+DOMAIN-SUFFIX,ipinfo.io,DIRECT
 # 直连 https://api.ipify.org
-DOMAIN,api.ipify.org,DIRECT
+DOMAIN,api.ipify.org,PROXY
 # 关键字匹配 https://api64.ipify.org
 DOMAIN-KEYWORD,api64.ipify,DIRECT
 # 阻止 https://example.org/
