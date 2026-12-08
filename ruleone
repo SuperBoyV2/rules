@@ -1,22 +1,19 @@
 [Rule]
 
-// YouTube
+# [YouTube]
 DOMAIN-SUFFIX,youtube.com,PROXY
 DOMAIN-SUFFIX,youtu.be,PROXY
 DOMAIN-SUFFIX,ytimg.com,PROXY
 DOMAIN-SUFFIX,googlevideo.com,PROXY
 
-// Twitter / X
+# [Twitter / X]
 DOMAIN-SUFFIX,twitter.com,PROXY
 DOMAIN-SUFFIX,x.com,PROXY
 DOMAIN-SUFFIX,twimg.com,PROXY
 DOMAIN-SUFFIX,t.co,PROXY
 
-// WeChat domains and IPs
+# [WeChat domains and IPs]
 DOMAIN-SUFFIX,weixin.qq.com,DIRECT
 DOMAIN-SUFFIX,wx.qq.com,DIRECT
 DOMAIN-SUFFIX,wechat.com,DIRECT
-DOMAIN-SUFFIX,weixin.com,DIRECT
-DOMAIN-SUFFIX,qpic.cn,DIRECT
 IP-CIDR,101.32.104.4/32,DIRECT
-
