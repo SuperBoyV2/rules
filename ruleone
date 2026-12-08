@@ -1,6 +1,14 @@
 [Rule]
 
-# 域名后缀、完整域名和关键字。接入 VPN 后可比较三个地址返回的出口 IP。
-# 代理 https://ipinfo.io/ip
-DOMAIN-SUFFIX,ipinfo.io,DIRECT
+// YouTube
+DOMAIN-SUFFIX,youtube.com,PROXY
+DOMAIN-SUFFIX,youtu.be,PROXY
+DOMAIN-SUFFIX,ytimg.com,PROXY
+DOMAIN-SUFFIX,googlevideo.com,PROXY
+
+// Twitter / X
+DOMAIN-SUFFIX,twitter.com,PROXY
+DOMAIN-SUFFIX,x.com,PROXY
+DOMAIN-SUFFIX,twimg.com,PROXY
+DOMAIN-SUFFIX,t.co,PROXY
 
