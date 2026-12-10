@@ -1,17 +1,5 @@
 [Rule]
 
-# [YouTube]
-DOMAIN-SUFFIX,youtube.com,PROXY
-DOMAIN-SUFFIX,youtu.be,PROXY
-DOMAIN-SUFFIX,ytimg.com,PROXY
-DOMAIN-SUFFIX,googlevideo.com,PROXY
-
-# [Twitter / X]
-DOMAIN-SUFFIX,twitter.com,PROXY
-DOMAIN-SUFFIX,x.com,PROXY
-DOMAIN-SUFFIX,twimg.com,PROXY
-DOMAIN-SUFFIX,t.co,PROXY
-
 # [Yandex Services and Kinopoisk]
 DOMAIN-SUFFIX,yandex.ru,DIRECT
 DOMAIN-SUFFIX,ya.ru,DIRECT
@@ -45,3 +33,17 @@ DOMAIN-SUFFIX,tinkoff.ru,DIRECT
 
 # [Gosuslugi Government Services and Sign-In]
 DOMAIN-SUFFIX,gosuslugi.ru,DIRECT
+
+# [YouTube]
+DOMAIN-SUFFIX,youtube.com,PROXY
+DOMAIN-SUFFIX,youtu.be,PROXY
+DOMAIN-SUFFIX,ytimg.com,PROXY
+DOMAIN-SUFFIX,googlevideo.com,PROXY
+
+# [Twitter / X]
+DOMAIN-SUFFIX,twitter.com,PROXY
+DOMAIN-SUFFIX,x.com,PROXY
+DOMAIN-SUFFIX,twimg.com,PROXY
+DOMAIN-SUFFIX,t.co,PROXY
+
+
