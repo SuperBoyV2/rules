@@ -12,8 +12,36 @@ DOMAIN-SUFFIX,x.com,PROXY
 DOMAIN-SUFFIX,twimg.com,PROXY
 DOMAIN-SUFFIX,t.co,PROXY
 
-# [WeChat domains and IPs]
-DOMAIN-SUFFIX,weixin.qq.com,DIRECT
-DOMAIN-SUFFIX,wx.qq.com,DIRECT
-DOMAIN-SUFFIX,wechat.com,DIRECT
-IP-CIDR,101.32.104.4/32,DIRECT
+# [Yandex Services and Kinopoisk]
+DOMAIN-SUFFIX,yandex.ru,DIRECT
+DOMAIN-SUFFIX,ya.ru,DIRECT
+DOMAIN-SUFFIX,go.yandex,DIRECT
+DOMAIN-SUFFIX,yandex.net,DIRECT
+DOMAIN-SUFFIX,yastatic.net,DIRECT
+DOMAIN-SUFFIX,kinopoisk.ru,DIRECT
+
+# [VK, VK Messenger, OK, MAX and Mail.ru]
+DOMAIN-SUFFIX,vk.ru,DIRECT
+DOMAIN-SUFFIX,vk.com,DIRECT
+DOMAIN-SUFFIX,vk.me,DIRECT
+DOMAIN-SUFFIX,ok.ru,DIRECT
+DOMAIN-SUFFIX,max.ru,DIRECT
+DOMAIN-SUFFIX,mail.ru,DIRECT
+
+# [Ozon, Wildberries and Avito]
+DOMAIN-SUFFIX,ozon.ru,DIRECT
+DOMAIN-SUFFIX,wildberries.ru,DIRECT
+DOMAIN-SUFFIX,avito.ru,DIRECT
+
+# [2GIS Maps and Russian Railways]
+DOMAIN-SUFFIX,2gis.ru,DIRECT
+DOMAIN-SUFFIX,2gis.com,DIRECT
+DOMAIN-SUFFIX,rzd.ru,DIRECT
+
+# [Sberbank and T-Bank]
+DOMAIN-SUFFIX,sberbank.ru,DIRECT
+DOMAIN-SUFFIX,tbank.ru,DIRECT
+DOMAIN-SUFFIX,tinkoff.ru,DIRECT
+
+# [Gosuslugi Government Services and Sign-In]
+DOMAIN-SUFFIX,gosuslugi.ru,DIRECT
